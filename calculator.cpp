@@ -1,7 +1,6 @@
 #include <iostream>
 using namespace std;
 
-// Function prototypes
 int Addition(int, int);
 int Subtraction(int, int);
 int Multiplication(int, int);
